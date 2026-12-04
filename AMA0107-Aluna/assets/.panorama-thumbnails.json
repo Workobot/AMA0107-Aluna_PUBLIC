@@ -1,0 +1,64 @@
+{
+  "entries": {
+    "[\"Aluna\",\"amenidades\",\"Porteria\"]": {
+      "pose": {
+        "pitch": -8,
+        "yaw": 88,
+        "fov": 90
+      },
+      "signature": "c43d33601ab55c79489ed2fba7217623aab084b30f08d0c1749192ec6fd1f116",
+      "outputSize": 91218,
+      "outputMtime": 1796391017792.3928
+    },
+    "[\"Aluna\",\"amenidades\",\"Cancha\"]": {
+      "pose": {
+        "pitch": -18,
+        "yaw": 91,
+        "fov": 90
+      },
+      "signature": "150e3c1f4cb29df613c2d9df500dcade51ff99c755bd701142aa30b5db4e7d14",
+      "outputSize": 136418,
+      "outputMtime": 1796391018000.9585
+    },
+    "[\"Aluna\",\"amenidades\",\"ParqueInfantil\"]": {
+      "pose": {
+        "pitch": -14,
+        "yaw": 91,
+        "fov": 90
+      },
+      "signature": "2abf9812a21967ff5406cbe32da9c6db4b013a04b4304537af3981cc0d21f75c",
+      "outputSize": 173130,
+      "outputMtime": 1796391018231.9827
+    },
+    "[\"Aluna\",\"amenidades\",\"Piscina\"]": {
+      "pose": {
+        "pitch": -13,
+        "yaw": 76,
+        "fov": 90
+      },
+      "signature": "50d26c90605d3bdbfc96ecc82d2b5462c5acd9fa2a2030647019066d862e13c7",
+      "outputSize": 134062,
+      "outputMtime": 1796391018434.5107
+    },
+    "[\"Aluna\",\"amenidades\",\"Piscina2\"]": {
+      "pose": {
+        "pitch": -15,
+        "yaw": 0,
+        "fov": 90
+      },
+      "signature": "9a0d62736faddcebcf21c4d6138885a0f4186945204adfdccfcff74925bd717b",
+      "outputSize": 104620,
+      "outputMtime": 1796391018626.537
+    },
+    "[\"Aluna\",\"amenidades\",\"Terraza\"]": {
+      "pose": {
+        "pitch": -10,
+        "yaw": 108,
+        "fov": 90
+      },
+      "signature": "ad093eef5178bc476d2625d52bb6eb69bed97a8a408677b7757ca60f1a64f787",
+      "outputSize": 133958,
+      "outputMtime": 1796391018823.281
+    }
+  }
+}
